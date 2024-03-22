@@ -7,20 +7,14 @@ Welcome to the Tale-EKG wiki. This documentation covers various topics.
 - [Installation](./Installation)
 - [Quick Start](./QuickStart)
 
-## 🛠️ Implementation
-- [FaMe-modeler](./FaMe-modeler)
-- [FaMe-ros](./FaMe-ROS)
-
-## 🤖 Experiments
-- [SimulationEnvironment](./SimulationEnvironment)
-- [PhysicalEnvironment](./PhysicalEnvironment)
+## 🤖 HowTo
+- [Tool](./Tool)
 
 ## 🌐 External Resources
-- [bpmn.io](https://bpmn.io/)
-- [ROS2](https://docs.ros.org/en/foxy/index.html)
-- [Gazebo](https://gazebosim.org/home)
+- [Python](https://www.python.org/)
+- [Neo4j](https://neo4j.com/)
+- [dagre-d3](https://github.com/dagrejs/dagre-d3)
+- [EKG tutorial](https://github.com/multi-dimensional-process-mining/eventgraph_tutorial/tree/main)
 
 ## 📝 License
-- [License Information](https://github.com/SaraPettinari/fame/blob/main/LICENSE)
-
-
+- [License Information](./LICENSE.md)
