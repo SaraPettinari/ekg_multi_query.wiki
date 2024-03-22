@@ -7,6 +7,7 @@
 
 ![image](https://github.com/SaraPettinari/ekg_multi_query/assets/26749593/cb0e2be8-7a88-455e-ad9a-f9201e302edb)
 
+  * _lifecycle_ is required for continuous perspectives analysis (spatial movement over time)
   * _msg_id_ and _msg_role_ are required for communication analysis
   * Selecting _msg_id_ also as an entity, enables the creation of communication directly-follows relations
   * _x_, _y_ and _z_ parameters are required for spatial analysis
