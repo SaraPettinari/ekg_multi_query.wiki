@@ -1,0 +1,20 @@
+# Tale-EKG
+
+## Getting Started
+- [Introduction](./Introduction)
+- [Installation](./Installation)
+- [Quick Start](./QuickStart)
+
+## HowTo
+- [Tool](./Tool)
+
+## External Resources
+- [Python](https://www.python.org/)
+- [Neo4j](https://neo4j.com/)
+- [dagre-d3](https://github.com/dagrejs/dagre-d3)
+- [EKG tutorial](https://github.com/multi-dimensional-process-mining/eventgraph_tutorial/tree/main)
+
+## License
+- [License Information](./LICENSE.md)
+
+
