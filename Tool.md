@@ -31,4 +31,5 @@ The graph can be manipulated via:
 ### Enhancement interface
 The _Enhancement GUI_ button uploads the visualization of the aggregated EKG and the multiple perspectives:
 
+![image](https://github.com/SaraPettinari/ekg_multi_query/assets/26749593/1751f6cd-e2b8-486d-9eff-87a08119a2c8)
 
