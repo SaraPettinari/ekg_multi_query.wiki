@@ -15,6 +15,6 @@
 - [EKG tutorial](https://github.com/multi-dimensional-process-mining/eventgraph_tutorial/tree/main)
 
 ## License
-- [License Information](./LICENSE.md)
+- [License Information](https://github.com/SaraPettinari/ekg_multi_query/blob/dev-2.0/LICENSE)
 
 
